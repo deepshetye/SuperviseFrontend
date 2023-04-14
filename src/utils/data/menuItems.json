@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Dashboard",
+    "icon": "/icons/home.svg",
+    "outlinedIcon": "/icons/homeOutline.svg",
+    "link": "/dashboard"
+  },
+  {
+    "title": "Team",
+    "icon": "/icons/team.svg",
+    "outlinedIcon": "/icons/team.svg",
+    "link": "/teams"
+  },
+  {
+    "title": "Integrations",
+    "icon": "/icons/integrations.svg",
+    "outlinedIcon": "/icons/integrations.svg",
+    "link": "/integrations"
+  },
+  {
+    "title": "Settings",
+    "icon": "/icons/settings.svg",
+    "outlinedIcon": "/icons/settings.svg",
+    "link": "/settings"
+  }
+]
